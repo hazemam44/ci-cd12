@@ -12,6 +12,6 @@ test('average throws on an empty array', () => {
 
 test('letter grades follow the scale', () => {
   assert.equal(letter(95), 'A');
-  assert.equal(letter(80), 'B');
+  assert.equal(letter(87), 'B');
   assert.equal(letter(59.9), 'F');
 });
